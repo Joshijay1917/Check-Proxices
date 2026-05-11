@@ -8,3 +8,5 @@ Scrape/main.py
 Scrape/__pycache__/
 bot_test.py
 __pycache__/
+config.bat
+node_modules

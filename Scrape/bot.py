@@ -1,6 +1,8 @@
 import asyncio
 from playwright.async_api import async_playwright
 
+import utils.transport
+import utils.session
 # Replace this with your actual API token from the Scrape.do dashboard
 API_TOKEN = "583bfa1603754ec9b05d47ecc5ba15dd00d6052be80"
 
